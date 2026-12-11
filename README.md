@@ -2,11 +2,11 @@
 
 
 
-\# 🎀 Python Calculator
+# 🎀 Python Calculator
 
 
 
-\### ✨ Simple calculations, made easy.
+### ✨ Simple calculations, made easy.
 
 
 
@@ -162,7 +162,7 @@ The calculator runs directly in your terminal.
 
 
 
-\### 💗 Made with Python
+### 💗 Made with Python
 
 
 
