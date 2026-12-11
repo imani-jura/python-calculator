@@ -14,11 +14,11 @@ A beginner-friendly calculator built with Python.
 
 
 
-!\[Python](https://img.shields.io/badge/Python-3.14-blue?style=for-the-badge\&logo=python\&logoColor=white)
+**Language:** Python 3.14.7
 
-!\[Status](https://img.shields.io/badge/Status-Completed-ff69b4?style=for-the-badge)
+**Status:** Completed 🌷
 
-!\[Project](https://img.shields.io/badge/Project-Beginner-purple?style=for-the-badge)
+**Project:** Beginner
 
 
 
@@ -30,7 +30,7 @@ A beginner-friendly calculator built with Python.
 
 
 
-\## 🌷 About The Project
+## 🌷 About The Project
 
 
 
@@ -42,7 +42,7 @@ I created this application to practice Python fundamentals, including variables,
 
 
 
-\## 💻 Features
+## 💻 Features
 
 
 
@@ -60,7 +60,7 @@ I created this application to practice Python fundamentals, including variables,
 
 
 
-\## 🛠️ Built With
+## 🛠️ Built With
 
 
 
@@ -72,7 +72,7 @@ I created this application to practice Python fundamentals, including variables,
 
 
 
-\## 🚀 How To Run
+## 🚀 How To Run
 
 
 
@@ -112,7 +112,7 @@ I created this application to practice Python fundamentals, including variables,
 
 
 
-\## 📸 Preview
+## 📸 Preview
 
 
 
@@ -120,7 +120,7 @@ The calculator runs directly in your terminal.
 
 
 
-\## 📚 What I Learned
+## 📚 What I Learned
 
 
 
@@ -140,7 +140,7 @@ The calculator runs directly in your terminal.
 
 
 
-\## 🌸 Future Improvements
+## 🌸 Future Improvements
 
 
 
